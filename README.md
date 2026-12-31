@@ -22,6 +22,12 @@ Open `http://localhost:3000`. The development server is configured to bind to `0
 
 No account, backend, paid API, mock test, timer, score tracker, or study schedule is required. Data stays in the browser's localStorage; export a JSON backup to move it to another browser or device.
 
+## GitHub Pages
+
+The published notebook is available at <https://nourbenchaaben.github.io/toefl_notes/>.
+
+The workflow in `.github/workflows/deploy.yml` builds a static Next.js export and deploys it with GitHub Actions. To test the Pages build locally, run `GITHUB_PAGES=true npm run build`; the static files are written to `out/`.
+
 ## Checks
 
 ```bash
